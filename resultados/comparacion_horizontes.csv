@@ -1,0 +1,3 @@
+Modelo,Escenario,WAPE,Sesgo,Observaciones
+XGBoost,Mes siguiente (incorrecto),25.58545227988962,-2.0092661635637,1286
+XGBoost,Mes cubierto (correcto),24.868011209368586,-0.9529765578252318,1286
